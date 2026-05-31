@@ -1,0 +1,67 @@
+# depslib dependency file v1.0
+1780135756 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\main.c
+	<stdio.h>
+	"include/lab1.h"
+	"include/lab2.h"
+	"include/lab3.h"
+	"include/lab4.h"
+	"include/lab5.h"
+	"include/lab6.h"
+
+1778926554 c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\include\lab1.h
+
+1778926674 c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\include\lab2.h
+
+1778926674 c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\include\lab3.h
+
+1778926674 c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\include\lab4.h
+
+1778926674 c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\include\lab5.h
+
+1779523586 c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\include\lab6.h
+
+1778925296 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\scr\add.c
+
+1778928963 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\scr\lab1.c
+	<stdio.h>
+	<math.h>
+	"../include/lab1.h"
+	"../include/add.h"
+
+1778929365 c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\include\add.h
+
+1778929074 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\scr\lab2.c
+	<stdio.h>
+	"../include/lab2.h"
+	"../include/add.h"
+
+1778959608 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\scr\lab3.c
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+	"../include/lab3.h"
+	"../include/add.h"
+
+1778960716 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\scr\lab5.c
+	<stdio.h>
+	"../include/lab5.h"
+	"../include/add.h"
+
+1778929126 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\scr\lab6.c
+	<stdio.h>
+	"../include/lab6.h"
+	"../include/add.h"
+
+1778961062 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\scr\lab4.c
+	<stdio.h>
+	<ctype.h>
+	"../include/lab4.h"
+	"../include/add.h"
+
+1780135706 source:c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\scr\lab7.c
+	<stdio.h>
+	"../include/lab7.h"
+	"../include/add.h"
+
+1779530522 c:\users\katc ekaterina\desktop\hwrk\программирование\проекты\project x\include\lab7.h
+
